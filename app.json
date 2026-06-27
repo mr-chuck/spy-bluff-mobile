@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Spy Bluff",
+    "slug": "spy-bluff-mobile",
+    "version": "1.0.0",
+    "runtimeVersion": "1.0.0",
+    "orientation": "portrait",
+    "description": "A party bluffing game where one of you is lying through their teeth — and the rest are about to find out. Fully offline, no account needed.",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f1e8d2"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.chetanusgoel.spybluff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f1e8d2"
+      },
+      "package": "com.chetanusgoel.spybluff",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "backgroundColor": "#f1e8d2"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "spybluff",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "1946d32f-eba7-4564-b9d5-89d7bf1e88ed"
+      }
+    },
+    "owner": "aicobblerdev"
+  }
+}
